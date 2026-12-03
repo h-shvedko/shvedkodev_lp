@@ -34,7 +34,7 @@
       "a": "No. Laravel's starter kits contain working screens for login, registration, password reset and email verification. They can be restyled with your colours and type in little time. Custom screens are worth it when the process differs, for example invitation-only registration, single sign-on or extra steps during sign-up."
     }
   ],
-  "meta_description": "Figma vs Laravel: From Design to Laravel App – why they are not alternatives, and what a design must specify for Laravel.",
+  "meta_description": "Figma is a design tool, Laravel is a PHP framework. Figma vs Laravel: From Design to Laravel App shows how one becomes the other.",
   "example_body": null,
   "generated_at": "2026-10-01T15:18:33.503Z",
   "updated_at": "2026-10-01T18:58:05.144Z"

@@ -146,6 +146,7 @@ function related(ctx, page) {
         if (o.axis === 'services' && page.axis === 'services' && (o.entity_a === page.entity_a || o.entity_b === page.entity_b)) score = 2;
         if (o.axis !== page.axis && cta !== 'agency' && taxonomy.cta(o.axis, o.entity_a) === cta) score = 2;
         if (o.axis === 'guides' && page.axis === 'guides' && (o.entity_a === parent || taxonomy.parent(o.axis, o.entity_a) === page.entity_a)) score = 3;
+        if (o.axis === 'guides' && taxonomy.seeAlso(page.axis, page.entity_a).indexOf(o.entity_a) !== -1) score = 4;
         return score ? { page: o, score: score, order: i } : null;
     }).filter(Boolean).sort(function(a, b) {
         return b.score - a.score || a.order - b.order;

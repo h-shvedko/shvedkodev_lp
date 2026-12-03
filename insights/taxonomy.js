@@ -264,6 +264,17 @@ function cta(axis, a) {
     return 'agency';
 }
 
+// Guides that answer the next question of the same reader and link to each other.
+var SEE_ALSO = {
+    'laravel-development-cost': ['laravel-running-costs'],
+    'website-maintenance-contract': ['laravel-running-costs'],
+    'laravel-running-costs': ['laravel-development-cost', 'website-maintenance-contract']
+};
+
+function seeAlso(axis, a) {
+    return axis === 'guides' ? (SEE_ALSO[a] || []) : [];
+}
+
 function parent(axis, a) {
     return axis === 'guides' && GUIDES[a].parent ? GUIDES[a].parent : null;
 }
@@ -294,6 +305,7 @@ function blog(axis, a) {
 }
 
 module.exports = {
+    seeAlso: seeAlso,
     blog: blog,
     AXES: AXES, PERSONA_KEYS: PERSONA_KEYS, SERVICES: SERVICES, INDUSTRIES: INDUSTRIES,
     entries: entries, has: has, label: label, slugFor: slugFor, brief: brief, cta: cta,

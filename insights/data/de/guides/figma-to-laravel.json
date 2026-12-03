@@ -34,7 +34,7 @@
       "a": "Nein. Die Starter-Kits von Laravel enthalten funktionierende Bildschirme für Anmeldung, Registrierung, Passwort-Zurücksetzen und E-Mail-Bestätigung, die sich mit wenig Aufwand an Farben und Schrift anpassen lassen. Eigene Bildschirme lohnen sich, wenn der Ablauf abweicht, etwa bei Registrierung nur auf Einladung oder zentraler Anmeldung über ein anderes System."
     }
   ],
-  "meta_description": "Figma vs. Laravel: Vom Design zur Laravel-App – warum es keine Alternativen sind und was ein Design festlegen muss.",
+  "meta_description": "Figma ist ein Designwerkzeug, Laravel ein PHP-Framework. Figma vs. Laravel: Vom Design zur Laravel-App zeigt, wie das eine zum anderen wird.",
   "example_body": null,
   "generated_at": "2026-10-01T15:18:33.481Z",
   "updated_at": "2026-10-01T18:58:05.133Z"
